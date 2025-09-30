@@ -16,6 +16,11 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path, include
 import debug_toolbar
+
+admin.site.site_header = "Storefront Admin"
+admin.site.index_title = "Admin Portal"
+# admin.site.site_title = "Storefront Admin Portal"
+
 # hello
 urlpatterns = [
     path('admin/', admin.site.urls),
